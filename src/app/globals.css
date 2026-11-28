@@ -1,0 +1,41 @@
+﻿@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #081526;
+  --color-navy-900: #0F2744;
+  --color-navy-800: #16375E;
+  --color-navy-700: #1E497A;
+  --color-navy-100: #E6EEF7;
+  --color-navy-50: #F4F7FB;
+
+  --color-equity-700: #15803D;
+  --color-equity-600: #16A34A;
+  --color-equity-100: #DCFCE7;
+  --color-equity-50: #F0FDF4;
+
+  --color-gold-600: #C68B17;
+  --color-gold-100: #FEF3C7;
+  --color-crimson-700: #B91C1C;
+  --color-crimson-50: #FEF2F2;
+
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-heading: var(--font-plus-jakarta), var(--font-inter), system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: #ffffff;
+    color: #0f172a;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.015em;
+  }
+}
+
+.eeepem-accent-bar {
+  background: linear-gradient(90deg, #15803d 0%, #15803d 33.3%, #c68b17 33.3%, #c68b17 66.6%, #b91c1c 66.6%, #b91c1c 100%);
+}
